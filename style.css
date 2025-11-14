@@ -1,0 +1,110 @@
+* {
+    font-family: Arial;
+}
+
+body {
+    background-color: black;
+    color: white;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.pencarian {
+    border: 1px solid black;
+    width: 85%;
+    height: fit-content;
+    margin-left: 40px;
+    border-radius: 30px;
+    background-color: grey;
+    gap: 1rem;
+    display: flex;
+    align-items: center;
+    padding: .5rem;
+    margin-top: 15px;
+}
+
+#icon-pencarian {
+    width: 40px;
+    height: 40px;
+}
+
+#teks-pencarian {
+    font-weight: bold;
+    color: white;
+    font-size: 1.3rem;
+}
+
+.filter {
+    margin-top: 15px;
+}
+
+#filter-img {
+    width: 40px;
+    height: fit-content;
+}
+
+.more {
+    margin-top: 15px;
+    margin-left: 20px;
+}
+
+#more-img {
+    width: 40px;
+    height: fit-content;
+}
+
+.hari1 {
+    margin-top: 25px;
+}
+
+#Hari {
+    font-weight: bold;
+    color: white;
+    font-size: 1.5rem;
+    margin: 15px;
+}
+
+.poto {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 1rem; 
+    margin: 25px;
+
+}
+
+.img {
+    overflow: hidden;
+    border-radius: 16px;
+
+}
+
+img {
+    border-radius: 16px;
+    transition: 0.3s;
+    transform: scale(1.05);
+    width: 100%;
+}
+
+img:hover {
+    transform: scale(1.1);
+}
+
+.presiden,
+.pemandangan {
+    aspect-ratio: 1/1;
+    height: auto;
+}
+
+.kemarin {
+    font-weight: bold;
+    color: white;
+    font-size: 1.5rem;
+    margin: 15px;
+    margin-top: 30px;
+}
